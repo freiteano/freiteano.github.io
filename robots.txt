@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freiteano.github.io/sitemap.xml

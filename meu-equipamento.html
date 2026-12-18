@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu equipamento / My Gear – Freiteano</title>
+<meta name="description" content="O que Freiteano usa na música, na garagem e em casa — links para a Amazon Brasil e Amazon EUA. / Freiteano's gear: music, garage and home.">
+<link rel="canonical" href="https://freiteano.github.io/meu-equipamento.html">
+<meta property="og:title" content="Meu equipamento / My Gear – Freiteano"><meta property="og:image" content="https://freiteano.github.io/freiteano.jpg"><meta property="og:url" content="https://freiteano.github.io/meu-equipamento.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#14110f;--panel:#1d1915;--line:#352d26;--ink:#f3ebe1;--muted:#b3a593;--acc:#e0a458;--acc2:#c9713f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+a{color:var(--acc)}a:hover{color:#f2c58a}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:5;background:rgba(20,17,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:.5px}
+.back{color:var(--muted);text-decoration:none;font-size:14px}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.15}
+h1{font-size:clamp(34px,6vw,56px);margin:.1em 0 .3em}
+h2{font-size:28px;margin:48px 0 16px}
+.h3{font-family:Inter,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:22px 0 8px}
+.kicker{color:var(--acc);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;margin:0}
+.intro{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center;padding:48px 0 24px}
+.avatar{width:220px;height:220px;border-radius:50%;object-fit:cover;border:3px solid var(--acc)}
+.lead{font-size:18px;color:#e6dccf;max-width:62ch}.lead.en{font-size:15px;color:var(--muted)}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.soc a{border:1px solid var(--line);padding:6px 12px;border-radius:99px;text-decoration:none;font-size:13px;color:var(--ink)}
+.soc a:hover{border-color:var(--acc);color:var(--acc)}
+#q{width:100%;padding:12px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:16px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.filters button,.tools button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--acc);color:#1b130b;border-color:var(--acc);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px}
+.grid.small{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.card{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px}
+.card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px;background:var(--panel);transition:transform .2s}
+.card:hover img{transform:translateY(-3px)}
+.card .t{font-weight:600;font-size:15px;line-height:1.3}.card .l{font-size:12px;color:var(--muted)}
+.song .hero{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:36px;padding:36px 0 8px;align-items:start}
+.cover{width:100%;height:auto;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.about{font-size:18px;color:#e6dccf}
+.also{font-size:14px;color:var(--muted)}
+.tabs{display:flex;gap:10px;margin-top:28px}
+.tabs a,.btn{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:8px 16px;text-decoration:none;color:var(--ink);font-size:14px}
+.btn{background:var(--acc);color:#1b130b;border-color:var(--acc);font-weight:600}
+.lyrics{white-space:pre-line;font-size:18px;line-height:1.75;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 28px;max-width:760px}
+.facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:14px}
+.facts b{color:var(--ink)}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 14px}
+.cifra{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:15px;line-height:1.5;background:#0f0d0b;border:1px solid var(--line);border-radius:14px;padding:22px;overflow-x:auto;white-space:pre}
+.cifra .ch{color:var(--acc);font-weight:600}.cifra .sec{color:#8fc1b5;font-weight:600}
+.muted{color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 50px;color:var(--muted)}
+.small{font-size:13px}
+@media (max-width:720px){.intro,.song .hero{grid-template-columns:1fr}.avatar{width:150px;height:150px}.lyrics{padding:18px;font-size:17px}.cifra{font-size:13px;padding:14px}}
+.gear{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.gear li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.gear a{font-weight:600;text-decoration:none}.gear p{margin:6px 0 0;font-size:14px;color:var(--muted)}.disc{font-size:13px;color:var(--muted);border-left:3px solid var(--acc);padding-left:10px}</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="./">Freiteano</a><a class="back" href="./#musicas">Músicas</a></div></header>
+<main class="wrap">
+<p class="kicker" style="margin-top:40px">Freiteano</p>
+<h1>Meu equipamento / My Gear</h1>
+<p class="disc">Como Associado da Amazon, ganho com compras qualificadas. · As an Amazon Associate I earn from qualifying purchases.</p>
+<p class="lead">O que eu uso na música, na garagem e em casa. Quem está no Brasil: use a primeira parte (Amazon Brasil). Quem está nos EUA: veja a segunda.</p>
+<p class="lead en">The gear I use for music, in the garage and at home. In the US? Scroll to “My Gear (USA)”.</p>
+<p><a href="#brasil">🇧🇷 Brasil</a> · <a href="#usa">🇺🇸 USA</a></p>
+<section id="brasil"><h2>🇧🇷 Para quem está no Brasil</h2><p class="disc">Como Associado da Amazon, ganho com compras qualificadas.</p><h3 class="h3">Eu uso</h3><ul class="gear">
+<li><a href="https://www.amazon.com.br/dp/B0002DV7ZM?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Fender — suporte para violão/guitarra</a><p>Faz parte do meu equipamento e uso direto.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0F228R685?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Alice — capotraste para violão e guitarra</a><p>Esse eu tenho e recomendo.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B07MM1X19J?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Gaita cromática em Dó, 10 furos</a><p>Está no meu kit e não sai de perto.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0DGXKS88P?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">ADOOPE — fone de ouvido over-ear com fio</a><p>Uso no dia a dia e indico sem medo.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0DY1G3JL9?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Nefelibata — correia para guitarra com pontas de couro</a><p>Uso o modelo americano da Nefelibata e adoro; no Brasil, este é o modelo da marca.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0BHVFKBNB?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Thinkpro — kit extrator de parafusos</a><p>Tenho o kit extrator de parafusos da Thinkpro aqui nos EUA e virou item fixo. Por aí, a mesma marca vende este.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0D3LSTZHV?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Lifewit — sapateira de porta</a><p>Uso o modelo americano da Lifewit e adoro; no Brasil, este é o modelo da marca.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B08ZKQG4M1?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">LZLRUN — película cromada espelhada</a><p>Tenho o vinil cromado da LZLRUN aqui nos EUA e virou item fixo. Por aí, a mesma marca vende este.</p></li>
+</ul><h3 class="h3">Sugestões / Alternativas no Brasil</h3><ul class="gear">
+<li><a href="https://www.amazon.com.br/dp/B08F9YPHDG?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Giannini D12 DLX — violão 12 cordas eletroacústico</a><p>Aqui nos EUA eu uso o violão 12 cordas da Ibanez e é fantástico, faz diferença no dia a dia. No Brasil, esse é o similar que encontrei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0002H0JZC?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">D&#x27;Addario EJ27N — cordas de náilon para violão clássico</a><p>Também tenho um jogo de cordas de náilon parecido, da JYsun, e virou item fixo no meu kit. Por aí, essa é a opção que separei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0GY62LLZZ?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Pedaleira universal em alumínio, 3 peças</a><p>Tenho um jogo de capas de pedal da TNAIYH e não fico sem. Pra quem está no Brasil, esse aqui faz o mesmo trabalho.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0F44GS4XV?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Capa de volante Sportline universal</a><p>Minha capa de volante aqui nos EUA é da Szttswamp e eu adoro. Pra quem está no Brasil, esse é o equivalente que achei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0HCKRCMLF?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Kit de reparo para pneu sem câmara, 12 peças</a><p>Aqui nos EUA eu uso o kit de reparo de pneu da BETOOLL e é fantástico, faz diferença no dia a dia. No Brasil, esse é o similar que encontrei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B07DMB369N?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Stanley 78-024 — ferramenta para válvulas</a><p>Também tenho uma ferramenta de válvula de pneu parecida, da ecocstm, e virou item fixo no meu kit. Por aí, essa é a opção que separei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0HMJLM56J?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Suporte Splin para Starlink Gen 3/Gen 4</a><p>Tenho um suporte de teto para Starlink da Gitaobac e não fico sem. Pra quem está no Brasil, esse aqui faz o mesmo trabalho. Confira a geração da sua antena.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0CX2ZJCS7?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Foxlux 1CV — bomba submersível para água limpa com boia</a><p>Minha bomba submersível aqui nos EUA é da BOMGIE e eu adoro. Pra quem está no Brasil, esse é o equivalente que achei. Confira a voltagem (127V/220V).</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0FYHWWDR8?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Rabicho trançado em inox, 50 cm</a><p>Aqui nos EUA eu uso a mangueira de alimentação de torneira da Klabb e é fantástica, faz diferença no dia a dia. No Brasil, esse é o similar que encontrei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0794JC71P?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">3M VHB 4910 — fita dupla face</a><p>Também tenho uma fita dupla face de montagem parecida, da EZlifego, e virou item fixo no meu kit. Por aí, essa é a opção que separei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0FRB5N576?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Tag rastreadora compatível com o app Buscar</a><p>Tenho um rastreador Bluetooth da Tukio e não fico sem. Pra quem está no Brasil, esse aqui faz o mesmo trabalho.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0G95VGJGV?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Cadeira Xtreme Gamers Maximum</a><p>Minha cadeira gamer aqui nos EUA é da Mistpople e eu adoro. Pra quem está no Brasil, esse é o equivalente que achei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B07H15RJ1Q?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Destac — lustra-móveis 3 em 1</a><p>Aqui nos EUA eu uso o spray de polimento da Pledge e é fantástico, faz diferença no dia a dia. No Brasil, esse é o similar que encontrei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0H9BDLH8S?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Tenda gazebo sanfonada 3x3 m</a><p>Também tenho uma tenda pop-up parecida, da HEWOLF, e virou item fixo no meu kit. Por aí, essa é a opção que separei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0GH6YHQ87?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Ralador elétrico 5 em 1</a><p>Tenho um ralador elétrico da VVAKAM e não fico sem. Pra quem está no Brasil, esse aqui faz o mesmo trabalho.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B086YGJPFC?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Tramontina — bule de vidro com infusor</a><p>Meu bule de chá aqui nos EUA é da PARACITY e eu adoro. Pra quem está no Brasil, esse é o equivalente que achei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0BXQM66XR?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">MM House — jogo de utensílios de silicone e madeira</a><p>Aqui nos EUA tenho um jogo de utensílios de cozinha parecido e uso bastante. No Brasil, essa é a opção que separei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0DDQTZVR6?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Caneca Moscow Mule 100% cobre</a><p>Também tenho uma caneca de cobre parecida, da Kosdeg, e virou item fixo no meu kit. Por aí, essa é a opção que separei.</p></li>
+<li><a href="https://www.amazon.com.br/dp/B0CK46M6BK?tag=freiteanositebr-20" target="_blank" rel="sponsored noopener">Peitoral com guia para cães e gatos</a><p>Tenho um peitoral com guia para gato da BECHTEL e não fico sem. Pra quem está no Brasil, esse aqui faz o mesmo trabalho.</p></li>
+</ul></section>
+<section id="usa"><h2>🇺🇸 My Gear (USA)</h2><p class="disc">As an Amazon Associate I earn from qualifying purchases.</p>
+<h3 class="h3">Music</h3><ul class="gear">
+<li><a href="https://www.amazon.com/dp/B0F7H3VJYL?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Ibanez 12-string acoustic-electric guitar</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B0002DV7ZM?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Fender guitar stand</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0HDH73741?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Nefelibata leather &amp; velvet guitar strap</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B0F228R685?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Alice guitar capo</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0BXNT4L2L?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Classical guitar nylon strings (3 sets, with tuner &amp; capo)</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B07MM1X19J?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Chromatic harmonica in C, 10 holes</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0DGXKS88P?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">ADOOPE headphones</a><p>In my kit and in regular use.</p></li>
+</ul>
+<h3 class="h3">Garage & Car</h3><ul class="gear">
+<li><a href="https://www.amazon.com/dp/B0FST1MGYB?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Husky Liners Smoothback Bed Rail Caps</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0GKB4T7Q9?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Abliseoum LED Tail Lights Assembly</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B07S6191HB?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">AUTOSAVER88 LED Taillights Silverado 1999-2006</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0CNRM3JJM?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Nrgedzam 3PCS LED Cab Marker Lights Smoked</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B07XL9HGZZ?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Gempro LED Dually Fender Side Marker Lights Silverado/Sierra</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0C8D13L6S?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">UNIONSTAR Marker Lights</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B0DK6KR56Q?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">G-PLUS Headlights &amp; Fog Lights</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0DK12BQT7?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">JAGASOL Hitch Cover</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B0FNRYJS1F?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">VulgrCo License Plate</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0FVF125LN?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">TNAIYH 2PCS Non-Slip Car Pedal Covers</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B093D27Q6C?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Szttswamp Car Steering Wheel Cover</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0H3NXTBFX?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Carleef Turn Signal Socket</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B09KXM62Y4?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">RED WOLF Silverado Turn Signal Socket</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0FVX2HD66?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">KLN PERFORMANCE Turn Signal Switch</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B0H25RNHFP?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">STARTSHIP Wheel Simulator</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B084ZZ14G7?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Dorman Tire Hoist Cover</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B0D3VDWQX3?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">SZKAIDAG Upgraded New Starter Motor</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0F1TP8TW8?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Wllead Engine Starter Bolt Kit</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B0045T5E4O?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Thermal Zero Starter Blanket</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B00X7N9C88?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">MaxHiflo Engine Oil Change Kit</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B000WK111K?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">S100 Engine Brightener</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B07MR5FX8M?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">BETOOLL Tire Repair Kit</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B0F6K6MZKH?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">ecocstm Tire Valve Stem Removal Tool</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0BGY3JP4Q?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">X AUTOHAUX Brake Line Oil Hose Pipe</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B09Q8BTX95?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">DJ-Motor Brake Line Hose</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B09LHJXYC1?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">LZLRUN Chrome Mirror Vinyl Wrap Film</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B09JB6YC5K?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">AM Autoparts Recliner Handle</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0F7N7VTSR?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">GM Genuine Parts 19540420 Windshield Solvent Container Cap</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B0GKZSKXS7?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Gitaobac Roof Mount Kit</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0GS22T5HK?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">KYX Boat Trailer Jack</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B0FMXSP6J8?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Tnyeobae Safety Chain</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0F9FL83YH?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">RTUSUML RV Stairs</a><p>In my kit and in regular use.</p></li>
+</ul>
+<h3 class="h3">Home & Tools</h3><ul class="gear">
+<li><a href="https://www.amazon.com/dp/B0C7GXG7PS?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Thinkpro Bolt Extractor Set and Drill Bit Kit</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0BPHPMQCT?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">BOMGIE 1/3 HP Submersible Water Pump</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B09WMGRC4P?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Klabb Faucet Supply Line</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0CFB74S2X?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">ZephyrJazz Hose Service Kit</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B0G49B6KTY?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Krysay Hex Head Screw Bolt</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0FQ5R5RCP?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">wwsurpluses Lock Nuts</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B07VNSXY31?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">EZlifego Mounting Tape</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0H2CK79TY?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Lifewit Shoes Closet Organizer</a><p>In my kit and in regular use.</p></li>
+<li><a href="https://www.amazon.com/dp/B0GVYCLL9W?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Mistpople Gaming Chair</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0728BTKMD?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Pledge Polish Spray</a><p>Part of my own gear — I use it all the time.</p></li>
+<li><a href="https://www.amazon.com/dp/B0DKXP57GM?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">HEWOLF Pop Up Tents</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0G25Q799S?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Tukio Bluetooth Tracker Tags 4 Pack</a><p>In my kit and in regular use.</p></li>
+</ul>
+<h3 class="h3">Kitchen</h3><ul class="gear">
+<li><a href="https://www.amazon.com/dp/B0FGNQPR9M?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">VVAKAM Electric Cheese Grater</a><p>I bought it, I use it, I recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0CD3S43ZG?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">PARACITY Tea pot</a><p>Part of my own gear — I use it all the time.</p></li>
+</ul>
+<h3 class="h3">Other</h3><ul class="gear">
+<li><a href="https://www.amazon.com/dp/B0CSDJ6DJK?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">Korecase iPhone X/Xs Case</a><p>I own this one and recommend it.</p></li>
+<li><a href="https://www.amazon.com/dp/B0DGFX1XG9?tag=freiteanosite-20" target="_blank" rel="sponsored noopener">BECHTEL Cat Harness and Leash Set</a><p>In my kit and in regular use.</p></li>
+</ul>
+</section>
+</main>
+<footer><div class="wrap"><p class="brand">Freiteano</p><nav class="soc"><a href="https://open.spotify.com/artist/2PmUeh9eR3tyBipnI5p2Uv" rel="me noopener" target="_blank">Spotify</a><a href="https://music.apple.com/us/artist/freiteano/1825042694" rel="me noopener" target="_blank">Apple Music</a><a href="https://music.youtube.com/channel/UCdw29GatKlRPQ_xjBm0R8nQ" rel="me noopener" target="_blank">YouTube Music</a><a href="https://music.amazon.com/artists/B0FGXS7X7V/freiteano" rel="me noopener" target="_blank">Amazon Music</a><a href="https://www.youtube.com/@Freiteano" rel="me noopener" target="_blank">YouTube</a><a href="https://www.instagram.com/freiteano/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.tiktok.com/@freiteano" rel="me noopener" target="_blank">TikTok</a><a href="https://www.threads.com/@freiteano" rel="me noopener" target="_blank">Threads</a><a href="https://www.facebook.com/profile.php?id=61589443770368" rel="me noopener" target="_blank">Facebook</a></nav>
+<p class="small"><a href="meu-equipamento.html">Meu equipamento / My Gear</a> · <a href="https://hawsphwear.myshopify.com/collections/freiteano-music-merch" target="_blank" rel="noopener">Merch Freiteano · HAWSP Wear</a> · <a href="https://hawsphwear.myshopify.com/pages/support-freiteano" target="_blank" rel="noopener">Support the music</a></p>
+<p class="small">Letras, músicas e cifras © Freiteano. Voz, violão e gaita de Freiteano; parte da instrumentação finalizada com estúdio de IA.</p></div></footer></body></html>

@@ -67,6 +67,12 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 50px;colo
 .aff{border:1px solid var(--acc);border-radius:16px;padding:22px;margin:40px 0;background:rgba(224,164,88,.06)}
 .disc{font-size:14px;color:var(--muted)}
 .steps li{margin:6px 0}
+.demos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin:18px 0}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.demo .tag{color:var(--acc);font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.demo h3{font-family:Fraunces,Georgia,serif;font-size:20px;margin:0}
+.demo p{margin:0;color:#e6dccf;font-size:15px}
+.demo audio{width:100%;margin-top:auto}
 </style></head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="./">Freiteano</a><a class="back" href="./#musicas">Músicas</a></div></header>
@@ -81,7 +87,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 50px;colo
 <img src="vozes-everton-pt.jpg" alt="Everton, locutor brasileiro, no estúdio" loading="lazy" width="480" height="480">
 <span class="tag">Português do Brasil</span>
 <h3>Everton – locutor brasileiro</h3>
-<p>Voz calorosa e confiável para comerciais, institucionais, documentários e audiolivros.</p>
+<p>Português brasileiro natural e bem articulado: voz calorosa, clara e de confiança, sem tom robótico ou de tradução. Vai do anúncio animado à história contada com calma.</p>
 <audio controls preload="none" src="vozes-everton-pt.mp3"></audio>
 <a class="btn" href="https://elevenlabs.io/app/voice-library?voiceId=ijTeZaCueq9MXcKuJAMP" target="_blank" rel="noopener">Usar esta voz na ElevenLabs</a>
 </article>
@@ -101,6 +107,32 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 50px;colo
 <audio controls preload="none" src="vozes-ju-orus.mp3"></audio>
 <a class="btn" href="https://elevenlabs.io/app/voice-library?voiceId=R6sklUlDCUbkHWPVctvl" target="_blank" rel="noopener">Usar esta voz na ElevenLabs</a>
 </article>
+</section>
+
+<section id="demos">
+<h2>Demos por uso · Everton em português</h2>
+<p class="lead" style="font-size:16px">Três jeitos de usar a mesma voz. Ouça o que combina com o seu projeto.</p>
+<div class="demos">
+<article class="demo">
+<span class="tag">Atendimento e vendas</span>
+<h3>Agentes de IA, WhatsApp e CRM</h3>
+<p>Acolhedora, segura e resolutiva, para quem conversa com o cliente em tempo real.</p>
+<audio controls preload="none" src="vozes-demo-atendimento.mp3"></audio>
+</article>
+<article class="demo">
+<span class="tag">Narração e educação</span>
+<h3>Storytelling, aulas e e-learning</h3>
+<p>Ritmo fluido e clareza para prender a atenção do começo ao fim.</p>
+<audio controls preload="none" src="vozes-demo-narracao.mp3"></audio>
+</article>
+<article class="demo">
+<span class="tag">Abertura de vídeo e marca</span>
+<h3>Reels, Shorts, TikTok e anúncios</h3>
+<p>Presença marcante e energia na medida, para os primeiros segundos que decidem tudo.</p>
+<audio controls preload="none" src="vozes-demo-abertura.mp3"></audio>
+</article>
+</div>
+<p class="disc">Na biblioteca da ElevenLabs, a voz aparece como “Everton - Warm Brazilian Announcer” (ID ijTeZaCueq9MXcKuJAMP). Funciona em Text to Speech, Studio e ElevenAgents.</p>
 </section>
 
 <h2>Como usar · How to use</h2>
